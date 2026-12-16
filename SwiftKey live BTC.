@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SwiftKey Live BTC - Deposit • Buy BTC with USD • Sell BTC for USD</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#070b14;color:#fff}
+header{background:#0f172a;padding:16px;text-align:center;position:sticky;top:0;z-index:10}
+.logo{font-size:26px;font-weight:900;color:#f7931a}.logo span{color:#fff;font-size:14px;display:block;letter-spacing:2px}
+.live{margin-top:6px;font-size:13px;background:#16213a;display:inline-block;padding:6px 14px;border-radius:20px}.live b{color:#00ff88}
+.wrap{max-width:500px;margin:auto;padding:14px}
+.card{background:#141c30;border:1px solid #2a375a;border-radius:18px;padding:16px;margin-bottom:14px}
+h2{margin:0 0 8px}.price{font-size:36px;font-weight:900;text-align:center}.sub{text-align:center;color:#00ff88;font-weight:700}
+.tabs{display:flex;gap:8px;margin:12px 0}
+.tabs button{flex:1;padding:13px;border:none;border-radius:12px;font-weight:900;cursor:pointer;font-size:15px}
+.b1{background:#f7931a}.b2{background:#00c853;color:#fff}.b3{background:#2a375a;color:#fff}
+.tabs button.active{outline:2px solid #fff}
+label{font-size:13px;color:#aaa}
+input,select{width:100%;padding:14px;margin:6px 0 10px;border-radius:12px;border:1px solid #333;background:#070b14;color:#fff;font-size:16px}
+.btn{width:100%;padding:15px;border:none;border-radius:12px;background:#f7931a;font-weight:900;font-size:17px;cursor:pointer}
+.btn-green{background:#00c853;color:#fff}.btn-dark{background:#222;color:#fff}
+.box{background:#070b14;padding:12px;border-radius:12px;margin:8px 0;font-size:14px;line-height:1.6}
+.wallet{display:flex;gap:10px}.wallet div{flex:1;background:#070b14;padding:12px;border-radius:12px;text-align:center}
+.big{font-size:18px;font-weight:800}
+.hist{font-size:13px;line-height:1.9}.hist span{float:right;color:#aaa}
+footer{text-align:center;color:#777;font-size:12px;padding:20px}
+.badge{background:#f7931a;color:#000;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:900}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SWIFTKEY <span>LIVE BTC</span></div>
+<div style="font-size:12px;color:#aaa;margin-top:4px">Deposit Money • Buy Bitcoin with USD • Sell Bitcoin for USD</div>
+<div class="live">● LIVE BTC/USD <b id="livePrice">$97,240</b> • Bomet, Kenya</div>
+</
